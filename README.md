@@ -3,13 +3,15 @@
 **Excellence Centre for Academic Transformation**  
 *One Destination. Every Academic Dream.*
 
-## Official website
-https://e-cat007.github.io/ecat/
-
-The previous URL remains active as a branded handover:
+## Current official website
 https://e-cat007.github.io/2025ECAT/
 
-## ECAT learning points
+The ECAT brand upgrade is live at the existing official website above. The new shorter project address is prepared here:
+https://e-cat007.github.io/ecat/
+
+**Publishing note:** GitHub Pages is not yet enabled for this `ecat` repository. To activate the short address, open **Settings → Pages → Build and deployment → Source: GitHub Actions**, then run the **Deploy ECAT Learning Hub** workflow. The existing official website remains live in the meantime.
+
+## Learning points
 - **Main Centre:** Danrpur Tematha More, Gobindapur, Polba-Dadpur, Hooghly, West Bengal 712305 (W59X+QQX).
 - **Puinan Special Coaching Point:** Main road at Babnan More. A separate ECAT coaching point for students who cannot travel to Danrpur. A small initial batch; future intake may increase depending on availability.
 
@@ -29,6 +31,6 @@ Play Group to Class XII; Bengali and English medium; WBBSE, WBCHSE, CBSE and CIS
 - LinkedIn: https://www.linkedin.com/in/subhachat24/
 
 ## Website features
-Bengali + English default language; selectable Bengali, English or Hindi; animated photo carousel; single grouped school dropdown with all 13 places; two ECAT learning points; mentor/counselling profile; WhatsApp and email enquiry preparation; Mitra guided text and browser-voice helper.
+Bengali + English default language; selectable Bengali, English or Hindi; animated photo carousel; grouped school dropdown with all 13 route entries; Danrpur and Puinan learning points; mentor/counselling profile; WhatsApp and email enquiry preparation; Mitra guided text and browser-voice helper.
 
 Mitra answers common ECAT questions with guided local responses. Fully open-ended generative AI and automatic WhatsApp Business replies require a secure server-side integration.
